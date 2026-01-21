@@ -1,0 +1,11 @@
+version: "3.8"
+
+services:
+  kafka-service:
+    image: nexus.platon.uz/smartoffice/smart-office-docker-images/kafka-service:1.0.0
+    container_name: kafka-service
+    ports:
+      - "3002:3000"
+    env_file:
+      - .env
+

@@ -1,0 +1,22 @@
+# env
+.env
+.env.*
+
+# node
+node_modules/
+npm-debug.log*
+yarn-error.log*
+restart_nexus.sh
+
+# build
+dist/
+build/
+
+# logs
+logs/
+*.log
+
+# ide
+.vscode/
+.idea/
+.DS_Store
